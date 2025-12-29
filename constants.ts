@@ -1,0 +1,260 @@
+
+import { Relic } from './types.ts';
+
+export const RELICS_DATA: Relic[] = [
+  // APPARITIONS RECONNUES
+  {
+    id: 'lourdes-1858',
+    name: 'Sanctuaire de Notre-Dame de Lourdes',
+    saint: 'Sainte Bernadette Soubirous',
+    location: 'Grotte de Massabielle',
+    city: 'Lourdes',
+    coordinates: { lat: 43.0975, lng: -0.0456 },
+    description: "En 1858, la Vierge Marie apparaît 18 fois à la jeune Bernadette. Elle se présente comme 'l'Immaculée Conception'.",
+    century: '19ème siècle',
+    category: 'Apparition',
+    imageUrl: 'https://images.unsplash.com/photo-1597405230912-326932598380?q=80&w=1200'
+  },
+  {
+    id: 'rue-du-bac-apparition',
+    name: 'Apparitions de la Médaille Miraculeuse',
+    saint: 'Sainte Catherine Labouré',
+    location: '140 Rue du Bac',
+    city: 'Paris',
+    coordinates: { lat: 48.8510, lng: 2.3242 },
+    description: "En 1830, la Vierge Marie confie à Catherine Labouré la mission de faire frapper la Médaille Miraculeuse.",
+    century: '19ème siècle',
+    category: 'Apparition',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  },
+  {
+    id: 'paray-apparition',
+    name: 'Apparitions du Sacré-Cœur',
+    saint: 'Sainte Marguerite-Marie Alacoque',
+    location: 'Chapelle de la Visitation',
+    city: 'Paray-le-Monial',
+    coordinates: { lat: 46.4513, lng: 4.1167 },
+    description: "Ici, le Christ a révélé son Sacré-Cœur à Marguerite-Marie, demandant une fête pour son Coeur brûlant d'amour.",
+    century: '17ème siècle',
+    category: 'Apparition',
+    imageUrl: 'https://images.unsplash.com/photo-1549488344-cbb6c34ce08b?q=80&w=1200'
+  },
+  {
+    id: 'la-salette-1846',
+    name: 'Sanctuaire de Notre-Dame de la Salette',
+    saint: 'Maximin et Mélanie',
+    location: 'Montagne de la Salette',
+    city: 'La Salette-Fallavaux',
+    coordinates: { lat: 44.8516, lng: 5.8785 },
+    description: "La Vierge apparaît en pleurs à deux bergers en 1846, délivrant un message de conversion.",
+    century: '19ème siècle',
+    category: 'Apparition',
+    imageUrl: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200'
+  },
+  // TRÉSORS À DÉCOUVRIR
+  {
+    id: 'sainte-baume-grotte',
+    name: 'Grotte de la Sainte-Baume',
+    saint: 'Sainte Marie-Madeleine',
+    location: 'Massif de la Sainte-Baume',
+    city: 'Plan-d\'Aups-Sainte-Baume',
+    coordinates: { lat: 43.3275, lng: 5.7644 },
+    description: "La tradition rapporte que Marie-Madeleine y vécut 30 ans en pénitence après son arrivée en Provence.",
+    century: '1er siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1505489435671-80a165c60810?q=80&w=1200'
+  },
+  {
+    id: 'rocamadour-vierge-noire',
+    name: 'Sanctuaire de Rocamadour',
+    saint: 'Saint Amadour',
+    location: 'Cité religieuse',
+    city: 'Rocamadour',
+    coordinates: { lat: 44.7994, lng: 1.6189 },
+    description: "Accroché à la falaise, ce lieu abrite la Vierge Noire et le tombeau de Saint Amadour, ermite des premiers siècles.",
+    century: '12ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200'
+  },
+  {
+    id: 'mont-st-michel',
+    name: 'Abbaye du Mont-Saint-Michel',
+    saint: 'Saint Michel Archange',
+    location: 'Abbaye médiévale',
+    city: 'Le Mont-Saint-Michel',
+    coordinates: { lat: 48.6360, lng: -1.5114 },
+    description: "La 'Merveille de l'Occident', bâtie suite à la demande de l'Archange Michel à l'évêque Aubert en 708.",
+    century: '8ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1534017387340-08d728551699?q=80&w=1200'
+  },
+  {
+    id: 'uzeste-collegiale',
+    name: "Collégiale Notre-Dame d'Uzeste",
+    saint: 'Pape Clément V',
+    location: 'Place de l\'Église',
+    city: 'Uzeste',
+    coordinates: { lat: 44.4325, lng: -0.3228 },
+    description: "Magnifique église gothique abritant le tombeau en marbre blanc de Bertrand de Goth, devenu le Pape Clément V.",
+    century: '14ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  },
+  {
+    id: 'verdelais-sanctuaire',
+    name: 'Sanctuaire Notre-Dame de Verdelais',
+    saint: 'Vierge Marie',
+    location: 'Place des Allées',
+    city: 'Verdelais',
+    coordinates: { lat: 44.5888, lng: -0.2525 },
+    description: "Lieu de pèlerinage majeur en Guyenne, célèbre pour sa Vierge Consolatrice et son calvaire monumental.",
+    century: '12ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1512411434975-44280145c363?q=80&w=1200'
+  },
+  {
+    id: 'maison-jeanne-arc',
+    name: 'Maison Natale de Jeanne d\'Arc',
+    saint: 'Sainte Jeanne d\'Arc',
+    location: '2 Rue de la Basilique',
+    city: 'Domrémy-la-Pucelle',
+    coordinates: { lat: 48.4428, lng: 5.6744 },
+    description: "L'humble demeure où Jeanne est née et a entendu ses 'voix' l'appelant à délivrer la France.",
+    century: '15ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1200'
+  },
+  {
+    id: 'maison-cure-ars',
+    name: 'Presbytère du Saint Curé d\'Ars',
+    saint: 'Saint Jean-Marie Vianney',
+    location: 'Le Bourg',
+    city: 'Ars-sur-Formans',
+    coordinates: { lat: 45.9922, lng: 4.8231 },
+    description: "Demaurée restée intacte : on y voit son lit incendié par le démon, ses pauvres meubles et ses objets personnels.",
+    century: '19ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1549488344-cbb6c34ce08b?q=80&w=1200'
+  },
+  {
+    id: 'maison-therese-lisieux',
+    name: 'Les Buissonnets',
+    saint: 'Sainte Thérèse de Lisieux',
+    location: 'Chemin des Buissonnets',
+    city: 'Lisieux',
+    coordinates: { lat: 49.1469, lng: 0.2275 },
+    description: "La maison d'enfance de Thérèse, où elle a vécu avant d'entrer au Carmel. Un lieu empreint de douceur familiale.",
+    century: '19ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?q=80&w=1200'
+  },
+  {
+    id: 'anne-auray',
+    name: "Sanctuaire de Sainte-Anne-d'Auray",
+    saint: 'Sainte Anne',
+    location: 'Parvis du Sanctuaire',
+    city: "Sainte-Anne-d'Auray",
+    coordinates: { lat: 47.7031, lng: -2.9535 },
+    description: "Le plus important lieu de pèlerinage breton, où la mère de la Vierge est apparue à Yves Nicolazic en 1623.",
+    century: '17ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1590059392113-1466037e9659?q=80&w=1200'
+  },
+  {
+    id: 'martin-tours',
+    name: 'Basilique Saint-Martin de Tours',
+    saint: 'Saint Martin de Tours',
+    location: 'Rue Descartes',
+    city: 'Tours',
+    coordinates: { lat: 47.3927, lng: 0.6828 },
+    description: "Le tombeau de l'apôtre des Gaules, un sanctuaire qui fut l'un des plus grands centres de la chrétienté médiévale.",
+    century: '4ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  },
+  {
+    id: 'foy-conques',
+    name: 'Abbatiale Sainte-Foy',
+    saint: 'Sainte Foy',
+    location: 'Le Bourg',
+    city: 'Conques',
+    coordinates: { lat: 44.5994, lng: 2.3965 },
+    description: "Chef-d'œuvre de l'art roman sur le chemin de Compostelle, abritant le célèbre trésor et le reliquaire d'or de Sainte Foy.",
+    century: '11ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1518391846015-55a9cb000b21?q=80&w=1200'
+  },
+  {
+    id: 'madeleine-vezelay',
+    name: 'Basilique Sainte-Marie-Madeleine',
+    saint: 'Sainte Marie-Madeleine',
+    location: 'Sommet de la Colline',
+    city: 'Vézelay',
+    coordinates: { lat: 47.4664, lng: 3.7487 },
+    description: "La 'colline éternelle', magnifique basilique abritant des reliques de la sainte, point de départ historique des croisades.",
+    century: '12ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1541123439591-9015c6741344?q=80&w=1200'
+  },
+  {
+    id: 'joseph-cotignac',
+    name: 'Sanctuaire de Saint-Joseph',
+    saint: 'Saint Joseph',
+    location: 'Mont Bessillon',
+    city: 'Cotignac',
+    coordinates: { lat: 43.5283, lng: 6.1481 },
+    description: "Seul lieu au monde où Saint Joseph est apparu officiellement, faisant jaillir une source pour un berger assoiffé.",
+    century: '17ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  },
+  {
+    id: 'voile-chartres',
+    name: 'Cathédrale Notre-Dame de Chartres',
+    saint: 'Vierge Marie',
+    location: 'Cloître Notre-Dame',
+    city: 'Chartres',
+    coordinates: { lat: 48.4474, lng: 1.4877 },
+    description: "Célèbre pour ses vitraux bleus et pour le 'Voile de la Vierge', relique insigne offerte par Charles le Chauve.",
+    century: '12ème siècle',
+    category: 'Discovery',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  },
+  // CORPS INCORRUPTIBLES
+  {
+    id: 'bernadette-nevers',
+    name: "Châsse de Sainte Bernadette",
+    saint: 'Sainte Bernadette Soubirous',
+    location: 'Espace Bernadette Soubirous',
+    city: 'Nevers',
+    coordinates: { lat: 46.9918, lng: 3.1539 },
+    description: "Le corps intact de la voyante de Lourdes repose à Nevers depuis 1925.",
+    century: '19ème siècle',
+    category: 'Incorruptible',
+    imageUrl: 'https://images.unsplash.com/photo-1512411434975-44280145c363?q=80&w=1200'
+  },
+  {
+    id: 'cure-ars',
+    name: "Châsse du Saint Curé d'Ars",
+    saint: 'Saint Jean-Marie Vianney',
+    location: "Basilique d'Ars",
+    city: 'Ars-sur-Formans',
+    coordinates: { lat: 45.9922, lng: 4.8231 },
+    description: "Corps incorrompu du patron des curés de l'univers, exposé dans la Basilique.",
+    century: '19ème siècle',
+    category: 'Incorruptible',
+    imageUrl: 'https://images.unsplash.com/photo-1549488344-cbb6c34ce08b?q=80&w=1200'
+  },
+  {
+    id: 'rue-du-bac-incorruptible',
+    name: 'Sainte Catherine Labouré',
+    saint: 'Sainte Catherine Labouré',
+    location: '140 Rue du Bac',
+    city: 'Paris',
+    coordinates: { lat: 48.8510, lng: 2.3242 },
+    description: "Le corps intact de Sainte Catherine repose sous l'autel de la Vierge.",
+    century: '19ème siècle',
+    category: 'Incorruptible',
+    imageUrl: 'https://images.unsplash.com/photo-1548678957-316f227038fd?q=80&w=1200'
+  }
+];
